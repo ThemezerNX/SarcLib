@@ -35,7 +35,7 @@
     "dist"
   ],
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3"
   },
